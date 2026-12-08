@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CHAIN &amp; PRESS FC — 4 PASSES = +48% RISING SHOT</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; padding: 0; background: #0b1e13; }
+  body { display: flex; flex-direction: column; align-items: center; font-family: Arial, Helvetica, sans-serif; }
+  #wrap { width: 1280px; max-width: 100vw; }
+  canvas { display: block; width: 100%; height: auto; background: #1d7a33; }
+  #help { color: #cfe8d4; font-size: 14px; line-height: 1.5; padding: 10px 14px; max-width: 1280px; }
+  #help b { color: #ffd34d; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+</div>
+<div id="help">
+  <b>CHAIN &amp; PRESS FC</b> — Vale United vs Ironport FC. Move with <b>WASD / arrows</b>.
+  <b>X</b> or <b>click</b> passes to the open man. Hold <b>SPACE</b> to charge a shot, release to fire.
+  <b>SHIFT</b> sprints — but sprinting drains stamina. Chain passes to raise your shot:
+  every completed pass adds <b>+12% POWER / −15% SCATTER</b>, up to CHAIN x5.
+  Below 25% stamina you are GASSED: slower, and shots fly wide and flat. First to the final whistle wins — 90:00 ends the match.
+</div>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
