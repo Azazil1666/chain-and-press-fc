@@ -1,6 +1,6 @@
-[![Make.fun](https://make.fun/badge/best-soccer-game-20261207-1600.svg?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)](https://make.fun/bounty/best-soccer-game-20261207-1600)
-[![Rank](https://make.fun/badge/best-soccer-game-20261207-1600/Azazil1666/chain-press-fc/rank.svg?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard)
-[![Reward](https://make.fun/badge/best-soccer-game-20261207-1600/Azazil1666/chain-press-fc/reward.svg?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+[![make.fun](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/Azazil1666/chain-and-press-fc/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/Azazil1666/chain-and-press-fc/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
 
 # CHAIN & PRESS FC — 4 PASSES = +48% RISING SHOT
 
